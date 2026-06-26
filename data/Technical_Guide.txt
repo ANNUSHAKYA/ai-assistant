@@ -1,0 +1,18 @@
+ACME CORP - TECHNICAL INTEGRATION GUIDE
+
+Section 1: REST API Standards
+All external and internal REST APIs at Acme Corp must adhere to the following standards:
+- Base URL: APIs must use the format `https://api.acme.corp/v1/{resource}`.
+- Payload Format: JSON is the mandatory exchange format for request and response bodies.
+- Authentication: API requests must include a Bearer Token in the Authorization header (`Authorization: Bearer <API_TOKEN>`).
+- API Rate Limits: Standard APIs allow up to 100 requests per minute per IP address. Enterprise tier accounts can configure custom limits up to 1000 requests per minute.
+
+Section 2: Database Management & Backup Strategies
+Acme Corp uses PostgreSQL as the primary transactional database and BigQuery for analytical data warehouse capabilities.
+- Transactional Backups: Full database backups are taken nightly at 02:00 UTC and stored in highly durable cloud storage. Transaction logs are backed up every 15 minutes to allow Point-in-Time Recovery (PITR).
+- Analytical Pipeline: Sync jobs from PostgreSQL to BigQuery run every 4 hours. No raw customer credentials or decrypted passwords may be synced to the data warehouse.
+
+Section 3: Deployments & Server Security
+Applications are deployed as Docker containers in AWS Elastic Container Service (ECS) across multiple availability zones.
+- Access Controls: Production environments cannot be accessed via SSH. Deployments must occur via verified CI/CD pipelines (GitHub Actions).
+- Vulnerability Scanning: Docker images must be scanned for vulnerabilities before build approvals. High-severity issues block release.

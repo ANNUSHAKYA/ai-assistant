@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "question": "What is the employee leave policy?",
+    "expected_document": "HR_Policy.txt",
+    "topic": "HR"
+  },
+  {
+    "id": 2,
+    "question": "How many paid leaves can employees carry over to the next year?",
+    "expected_document": "HR_Policy.txt",
+    "topic": "HR"
+  },
+  {
+    "id": 3,
+    "question": "What is the sick leave policy and when do I need a medical certificate?",
+    "expected_document": "HR_Policy.txt",
+    "topic": "HR"
+  },
+  {
+    "id": 4,
+    "question": "What is the return window for customer purchases?",
+    "expected_document": "Customer_Policy.md",
+    "topic": "Customer Support"
+  },
+  {
+    "id": 5,
+    "question": "How long does a monthly software subscription refund take if cancelled?",
+    "expected_document": "Customer_Policy.md",
+    "topic": "Customer Support"
+  },
+  {
+    "id": 6,
+    "question": "What are the response time and resolution targets for P1 issues?",
+    "expected_document": "Customer_Policy.md",
+    "topic": "Customer Support"
+  },
+  {
+    "id": 7,
+    "question": "What is the mandatory length and complexity for passwords?",
+    "expected_document": "Compliance_Guidelines.md",
+    "topic": "Security"
+  },
+  {
+    "id": 8,
+    "question": "How long must financial records be retained?",
+    "expected_document": "Compliance_Guidelines.md",
+    "topic": "Security"
+  },
+  {
+    "id": 9,
+    "question": "What is the base URL and payload format for Acme REST APIs?",
+    "expected_document": "Technical_Guide.txt",
+    "topic": "IT Technical"
+  },
+  {
+    "id": 10,
+    "question": "What is the backup strategy and frequency for transactional databases?",
+    "expected_document": "Technical_Guide.txt",
+    "topic": "IT Technical"
+  }
+]
